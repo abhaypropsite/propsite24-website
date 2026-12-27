@@ -1,0 +1,212 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Propsite24 | Find Your Dream Property</title>
+<meta name="description" content="Explore residential and commercial properties in Noida, Noida Extension and Yamuna Expressway with Propsite24.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;color:#172238;background:#fff;line-height:1.6}
+:root{--navy:#10243b;--orange:#ed762d;--light:#f5f7fa}
+a{text-decoration:none;color:inherit}
+header{height:78px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;background:#fff;position:sticky;top:0;z-index:10;box-shadow:0 2px 15px #0000000d}
+.logo{font-size:27px;font-weight:800;color:var(--navy);letter-spacing:-1px}
+.logo span{color:var(--orange)}
+nav{display:flex;align-items:center;gap:25px;font-size:14px;font-weight:600}
+nav a:hover{color:var(--orange)}
+.nav-btn,.btn{background:var(--orange);color:white;padding:12px 21px;border-radius:5px;font-weight:700;display:inline-block}
+.menu{display:none;font-size:26px;cursor:pointer}
+.hero{min-height:550px;padding:100px 8%;display:flex;align-items:center;background:linear-gradient(90deg,#10243beF 0%,#10243b99 55%,#10243b22 100%),url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1800&q=85') center/cover;color:white}
+.hero-content{max-width:650px}
+.eyebrow{color:#ffb27e;font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:13px}
+.hero h1{font-size:52px;line-height:1.15;margin:18px 0}
+.hero p{font-size:17px;color:#e5eaf0;margin-bottom:28px;max-width:540px}
+.section{padding:75px 8%}
+.section-head{text-align:center;max-width:700px;margin:0 auto 40px}
+.section-head small{color:var(--orange);font-weight:800;letter-spacing:2px;text-transform:uppercase}
+.section-head h2{font-size:34px;color:var(--navy);margin:8px 0}
+.section-head p{color:#687487}
+.location-grid,.type-grid,.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.location-card{height:310px;border-radius:10px;overflow:hidden;position:relative;color:white;display:flex;align-items:end;padding:25px;background-size:cover;background-position:center}
+.location-card:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#07182be8,transparent 75%)}
+.location-card div{position:relative}
+.location-card h3{font-size:24px;margin-bottom:5px}
+.location-card p{font-size:14px;color:#e7eaf0}
+.location-card a{display:inline-block;margin-top:12px;color:#ffb27e;font-weight:bold}
+.type-section{background:var(--light)}
+.type-card{background:#fff;border:1px solid #e7ebf0;border-radius:10px;padding:30px;text-align:center}
+.type-card .symbol{font-size:35px;color:var(--orange)}
+.type-card h3{font-size:21px;margin:12px 0;color:var(--navy)}
+.type-card p{font-size:14px;color:#687487;margin-bottom:18px}
+.text-link{color:var(--orange);font-weight:700}
+.feature-card{border:1px solid #e8ebef;border-radius:10px;overflow:hidden;background:white}
+.feature-card img{width:100%;height:210px;object-fit:cover}
+.feature-card div{padding:20px}
+.feature-card h3{color:var(--navy);font-size:19px}
+.feature-card p{font-size:14px;color:#687487;margin:7px 0 12px}
+.why{background:var(--navy);color:white}
+.why .section-head h2{color:white}
+.why .section-head p{color:#c7d0dc}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:25px;text-align:center}
+.why-item{padding:20px}
+.why-item strong{font-size:20px;color:#ffb27e}
+.why-item p{font-size:14px;color:#d0d8e2;margin-top:8px}
+.cta{background:#fff4ed;text-align:center;padding:65px 8%}
+.cta h2{font-size:32px;color:var(--navy);margin-bottom:10px}
+.cta p{color:#687487;margin-bottom:22px}
+footer{background:#0b1b2c;color:#d5dce5;padding:50px 8% 20px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:35px}
+footer h3{color:white;margin-bottom:15px}
+footer p,footer a{font-size:14px;color:#c1cad5}
+footer a{display:block;margin:8px 0}
+footer a:hover{color:#ffb27e}
+.copyright{border-top:1px solid #344355;margin-top:35px;padding-top:18px;text-align:center;font-size:13px}
+@media(max-width:800px){
+ nav{display:none;position:absolute;top:78px;left:0;right:0;background:white;padding:22px;flex-direction:column;align-items:flex-start;box-shadow:0 8px 12px #0001}
+ nav.show{display:flex}.menu{display:block}
+ .hero{min-height:500px;padding:75px 7%}.hero h1{font-size:38px}
+ .location-grid,.type-grid,.feature-grid,.why-grid,.footer-grid{grid-template-columns:1fr}
+ .section{padding:55px 7%}.section-head h2{font-size:28px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <a class="logo" href="#">PROPSITE<span>24</span></a>
+  <div class="menu" onclick="document.querySelector('nav').classList.toggle('show')">☰</div>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#locations">Locations</a>
+    <a href="#residential">Residential</a>
+    <a href="#commercial">Commercial</a>
+    <a href="#about">About Us</a>
+    <a href="#contact">Contact</a>
+    <a class="nav-btn" href="https://wa.me/919220889500">Enquire Now</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <div class="eyebrow">Your Property. Your Future.</div>
+    <h1>Find the Right Property in the Right Location.</h1>
+    <p>Explore residential and commercial property opportunities across Noida, Noida Extension and Yamuna Expressway with Propsite24.</p>
+    <a class="btn" href="#locations">Explore Locations</a>
+  </div>
+</section>
+
+<section class="section" id="locations">
+  <div class="section-head">
+    <small>Explore by location</small>
+    <h2>Find Properties Across Key Locations</h2>
+    <p>Choose your preferred location and discover property options that match your needs.</p>
+  </div>
+  <div class="location-grid">
+    <article class="location-card" style="background-image:url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80')">
+      <div><h3>Noida</h3><p>Explore properties in Noida</p><a href="#contact">Explore Properties →</a></div>
+    </article>
+    <article class="location-card" style="background-image:url('https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=80')">
+      <div><h3>Noida Extension</h3><p>Discover homes and commercial spaces</p><a href="#contact">Explore Properties →</a></div>
+    </article>
+    <article class="location-card" style="background-image:url('https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=900&q=80')">
+      <div><h3>Yamuna Expressway</h3><p>Explore emerging property destinations</p><a href="#contact">Explore Properties →</a></div>
+    </article>
+  </div>
+</section>
+
+<section class="section type-section">
+  <div class="section-head">
+    <small>Choose your property</small>
+    <h2>What Are You Looking For?</h2>
+    <p>Browse property options based on your requirement.</p>
+  </div>
+  <div class="type-grid">
+    <article class="type-card" id="residential">
+      <div class="symbol">⌂</div>
+      <h3>Residential Properties</h3>
+      <p>Explore apartments, villas, plots and homes for your next move.</p>
+      <a class="text-link" href="#contact">Explore Residential →</a>
+    </article>
+    <article class="type-card" id="commercial">
+      <div class="symbol">▥</div>
+      <h3>Commercial Properties</h3>
+      <p>Discover shops, offices, retail spaces and commercial opportunities.</p>
+      <a class="text-link" href="#contact">Explore Commercial →</a>
+    </article>
+    <article class="type-card">
+      <div class="symbol">⌖</div>
+      <h3>Property Consultation</h3>
+      <p>Get assistance in shortlisting properties according to your needs.</p>
+      <a class="text-link" href="#contact">Talk to Our Team →</a>
+    </article>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <small>Discover opportunities</small>
+    <h2>Featured Properties</h2>
+    <p>Explore selected property opportunities. More project details will be added soon.</p>
+  </div>
+  <div class="feature-grid">
+    <article class="feature-card">
+      <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=80" alt="Residential property">
+      <div><h3>Residential Projects</h3><p>Explore homes across our key locations.</p><a class="text-link" href="#contact">Enquire Now →</a></div>
+    </article>
+    <article class="feature-card">
+      <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80" alt="Commercial building">
+      <div><h3>Commercial Spaces</h3><p>Find spaces for business and investment needs.</p><a class="text-link" href="#contact">Enquire Now →</a></div>
+    </article>
+    <article class="feature-card">
+      <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80" alt="Modern home">
+      <div><h3>New Opportunities</h3><p>Connect with our team for the latest listings.</p><a class="text-link" href="#contact">Enquire Now →</a></div>
+    </article>
+  </div>
+</section>
+
+<section class="section why" id="about">
+  <div class="section-head">
+    <small>Why Propsite24</small>
+    <h2>Property Decisions Made Simpler</h2>
+    <p>We help property seekers explore options and make informed decisions.</p>
+  </div>
+  <div class="why-grid">
+    <div class="why-item"><strong>Location Focus</strong><p>Explore opportunities across key real-estate destinations.</p></div>
+    <div class="why-item"><strong>Multiple Options</strong><p>Residential and commercial property choices in one place.</p></div>
+    <div class="why-item"><strong>Personal Assistance</strong><p>Get connected with our team for property-related queries.</p></div>
+  </div>
+</section>
+
+<section class="cta" id="contact">
+  <h2>Looking for the Right Property?</h2>
+  <p>Tell us what you are looking for. Our team will be happy to assist.</p>
+  <a class="btn" href="https://wa.me/919220889500?text=Hi%20Propsite24%2C%20I%20am%20looking%20for%20a%20property.">Connect on WhatsApp</a>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div>
+      <h3>PROPSITE24</h3>
+      <p>Your real-estate property partner. Explore residential and commercial property opportunities across Noida, Noida Extension and Yamuna Expressway.</p>
+    </div>
+    <div>
+      <h3>Quick Links</h3>
+      <a href="#locations">Locations</a>
+      <a href="#residential">Residential</a>
+      <a href="#commercial">Commercial</a>
+      <a href="#about">About Us</a>
+    </div>
+    <div>
+      <h3>Contact</h3>
+      <a href="tel:+919220889500">+91 92208 89500</a>
+      <a href="mailto:propsite24@gmail.com">propsite24@gmail.com</a>
+      <a href="https://wa.me/919220889500">WhatsApp Us</a>
+    </div>
+  </div>
+  <div class="copyright">© 2026 Propsite24 Pvt. Ltd. All rights reserved.</div>
+</footer>
+</body>
+</html>
