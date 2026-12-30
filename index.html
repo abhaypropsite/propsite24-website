@@ -20,6 +20,8 @@ nav{display:flex;gap:28px;align-items:center;font-size:14px;font-weight:600;lett
 nav a{transition:color .3s ease}
 nav a{transition:color .3s ease}
 nav a:hover{color:var(--orange)}
+  .menu-btn{display:none;background:none;border:0;font-size:26px;color:var(--navy);cursor:pointer}
+nav.mobile-open{display:flex;flex-direction:column;position:absolute;top:90px;left:0;width:100%;background:#fff;padding:20px;box-shadow:0 5px 12px #00000015;z-index:20}
 .contact-btn,.primary-btn{background:var(--orange);color:#fff;padding:11px 19px;border-radius:5px;font-weight:700;display:inline-block}
 .hero{background:linear-gradient(90deg,#10243aee,#10243a88),url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1800&q=85') center/cover;min-height:530px;display:flex;align-items:center}
 .hero-content{max-width:1200px;margin:auto;padding:70px 22px;width:100%;color:#fff}
@@ -68,6 +70,8 @@ footer p{font-size:13px;margin-top:10px}
 .nav{padding:14px 18px;min-height:75px;flex-wrap:wrap}
 .logo img{height:42px!important}
 nav{display:none}
+  .menu-btn{display:block}
+nav.mobile-open{display:flex}
 .locations,.projects{grid-template-columns:1fr}
 .type-grid,.about-grid{grid-template-columns:1fr}
 .hero{min-height:460px}
@@ -90,6 +94,7 @@ section{padding:55px 18px}
 <a href="#about">About Us</a>
 <a href="#contact">Contact</a>
 </nav>
+  <button class="menu-btn" onclick="document.querySelector('nav').classList.toggle('mobile-open')">☰</button>
 <a class="contact-btn" href="tel:+919220889500">Contact Us</a>
 </div>
 </header>
