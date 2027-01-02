@@ -1,1 +1,96 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us | Propsite24</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;color:#10243a;background:#fff;line-height:1.6}
+:root{--navy:#10243a;--orange:#f47721;--light:#f5f7fa}
+.container{max-width:1150px;margin:auto;padding:0 22px}
+header{padding:15px 0;border-bottom:1px solid #eee}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo img{height:48px;width:auto}
+nav{display:flex;gap:22px;flex-wrap:wrap}
+nav a{color:var(--navy);text-decoration:none;font-size:14px;font-weight:bold}
+nav a:hover{color:var(--orange)}
+.hero{background:var(--navy);color:white;text-align:center;padding:65px 20px}
+.hero h1{font-size:38px;margin-bottom:12px}
+.hero p{color:#dce4ed}
+.contact-section{padding:60px 0}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px}
+h2{font-size:25px;margin-bottom:20px}
+.info{background:var(--light);padding:30px;border-radius:12px}
+.info p{margin:15px 0;color:#526273}
+.info a{color:var(--navy);text-decoration:none}
+.btn{display:inline-block;background:var(--orange);color:white!important;padding:13px 22px;border-radius:6px;text-decoration:none;font-weight:bold;margin-top:15px}
+.contact-form{padding:30px;border:1px solid #e8edf2;border-radius:12px}
+.contact-form input,.contact-form textarea{width:100%;padding:13px;margin:9px 0;border:1px solid #dce2e8;border-radius:6px;font:inherit}
+.contact-form button{background:var(--navy);color:white;border:0;padding:14px 25px;border-radius:6px;cursor:pointer;font-weight:bold}
+footer{background:#0b1a2b;color:white;text-align:center;padding:30px 15px;margin-top:30px}
+footer p{font-size:13px;margin:5px}
+@media(max-width:700px){
+.nav{flex-direction:column}
+nav{justify-content:center;gap:12px}
+.hero h1{font-size:29px}
+.contact-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="container nav">
+<a class="logo" href="index.html"><img src="./propsite-logo.png" alt="Propsite24 Logo"></a>
+<nav>
+<a href="index.html">Home</a>
+<a href="noida.html">Noida</a>
+<a href="noida-extension.html">Noida Extension</a>
+<a href="yamuna-expressway.html">Yamuna Expressway</a>
+<a href="about.html">About Us</a>
+<a href="contact.html">Contact</a>
+</nav>
+</div>
+</header>
 
+<section class="hero">
+<h1>Contact Propsite24</h1>
+<p>Let's help you find the right property for your future.</p>
+</section>
+
+<section class="contact-section">
+<div class="container contact-grid">
+<div class="info">
+<h2>Get In Touch</h2>
+<p><strong>Company:</strong> Propsite24 Pvt. Ltd.</p>
+<p><strong>Phone:</strong> +91 9220889500</p>
+<p><strong>Email:</strong> propsite24@gmail.com</p>
+<p><strong>Website:</strong> www.propsite24.in</p>
+<p><strong>Our Focus:</strong> Noida, Greater Noida West and Yamuna Expressway</p>
+<a class="btn" href="https://wa.me/919220889500">Chat on WhatsApp</a>
+</div>
+
+<div class="contact-form">
+<h2>Send an Enquiry</h2>
+<form action="https://formsubmit.co/propsite24@gmail.com" method="POST">
+<input type="hidden" name="_subject" value="New Propsite24 Website Enquiry">
+<input type="hidden" name="_captcha" value="false">
+<input type="text" name="name" placeholder="Your Name" required>
+<input type="tel" name="phone" placeholder="Mobile Number" required>
+<input type="email" name="email" placeholder="Email Address">
+<textarea name="message" rows="5" placeholder="Tell us what property you are looking for"></textarea>
+<button type="submit">Submit Enquiry</button>
+</form>
+</div>
+</div>
+</section>
+
+<footer>
+<p><strong>Propsite24 Pvt. Ltd.</strong></p>
+<p>Real Estate Solutions | Noida | Greater Noida West | Yamuna Expressway</p>
+<p>www.propsite24.in</p>
+</footer>
+</body>
+</html>
+```
